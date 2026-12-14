@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura XDR — Pro Studio Display & Holographic Workstation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav-glass" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Aura XDR</span>
+            </a>
+            <div class="nav-links">
+                <a href="#overview">Overview</a>
+                <a href="#specs">Specifications</a>
+                <a href="#bento">Architecture</a>
+                <a href="blog.html">Journal</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn-pill" onclick="openCheckout('Aura XDR Studio', 4999)">Pre-Order</button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="mobile-drawer-links">
+            <a href="#overview" class="mobile-link">Overview</a>
+            <a href="#specs" class="mobile-link">Specifications</a>
+            <a href="#bento" class="mobile-link">Architecture</a>
+            <a href="blog.html" class="mobile-link">Journal</a>
+            <button class="btn-pill" style="width: 100%; margin-top: 2rem;" onclick="openCheckout('Aura XDR Studio', 4999)">Pre-Order Now</button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero" id="overview">
+        <div class="hero-background">
+            <div class="glow-orb glow-orb-1"></div>
+            <div class="glow-orb glow-orb-2"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="badge animate-fade-in">
+                <span class="badge-dot"></span>
+                Introducing M3 Ultra Engine
+            </div>
+            <h1 class="hero-title animate-slide-up">
+                Beyond the <br>
+                <span class="serif-italic">Horizon</span> of Light.
+            </h1>
+            <p class="hero-subtitle animate-slide-up-delayed">
+                The world's first retinal holographic workstation. 32K liquid metal micro-lens array paired with quantum neural acceleration.
+            </p>
+            <div class="hero-cta animate-slide-up-delayed">
+                <button class="btn-primary" onclick="openCheckout('Aura XDR Studio', 4999)">
+                    <span>Configure & Order</span>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3.333 8h9.334M8 3.333L12.667 8 8 12.667" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <a href="#specs" class="btn-secondary">Explore Technical Specs</a>
+            </div>
+        </div>
+
+        <!-- Interactive 3D Product Showcase Simulator -->
+        <div class="product-showcase animate-scale-up">
+            <div class="display-frame">
+                <div class="display-screen">
+                    <div class="screen-ui">
+                        <div class="ui-header">
+                            <div class="ui-dots"><span></span><span></span><span></span></div>
+                            <div class="ui-title">aura_engine_core_v4.glsl</div>
+                            <div class="ui-status">LIVE 120Hz HDR</div>
+                        </div>
+                        <div class="ui-canvas-sim">
+                            <div class="wave-line"></div>
+                            <div class="wave-line"></div>
+                            <div class="wave-line"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="display-stand"></div>
+                <div class="display-base"></div>
+            </div>
+            <div class="showcase-controls">
+                <button class="control-chip active" onclick="switchAngle('front')">Front View</button>
+                <button class="control-chip" onclick="switchAngle('profile')">Profile</button>
+                <button class="control-chip" onclick="switchAngle('quantum')">Quantum Core</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Bento Grid Architecture -->
+    <section class="bento-section" id="bento">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Uncompromised <span class="serif-italic">Craftsmanship</span>.</h2>
+                <p class="section-subtitle">Every millimeter sculpted from aerospace-grade titanium and forged glass.</p>
+            </div>
+
+            <div class="bento-grid">
+                <!-- Bento 1 -->
+                <div class="bento-card bento-span-8">
+                    <div class="bento-content">
+                        <span class="bento-tag">RETINAL ENGINE</span>
+                        <h3>32K Holographic Visual Field</h3>
+                        <p>Self-emissive quantum dots deliver 4,000 nits sustained full-screen brightness with infinite contrast ratios and zero bloom.</p>
+                    </div>
+                    <div class="bento-visual visual-retinal"></div>
+                </div>
+
+                <!-- Bento 2 -->
+                <div class="bento-card bento-span-4">
+                    <div class="bento-content">
+                        <span class="bento-tag">THERMAL FLUIDICS</span>
+                        <h3>Silent Vapor Chamber</h3>
+                        <p>Micro-etched copper channels dissipate 350W of thermal load with zero audible decibels.</p>
+                    </div>
+                    <div class="bento-visual visual-thermal"></div>
+                </div>
+
+                <!-- Bento 3 -->
+                <div class="bento-card bento-span-4">
+                    <div class="bento-content">
+                        <span class="bento-tag">NEURAL ACCELERATION</span>
+                        <h3>96-Core NPU Matrix</h3>
+                        <p>Real-time ray tracing and on-device generative inference at 85 teraflops.</p>
+                    </div>
+                    <div class="bento-visual visual-neural"></div>
+                </div>
+
+                <!-- Bento 4 -->
+                <div class="bento-card bento-span-8">
+                    <div class="bento-content">
+                        <span class="bento-tag">CONNECTIVITY</span>
+                        <h3>Thunderbolt 5 & Quantum Link</h3>
+                        <p>Bidirectional 120Gbps throughput supporting daisy-chaining of up to six 8K reference displays simultaneously without compression.</p>
+                    </div>
+                    <div class="bento-visual visual-ports"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Specs Section -->
+    <section class="specs-section" id="specs">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Technical <span class="serif-italic">Specifications</span>.</h2>
+                <p class="section-subtitle">Engineered down to the angstrom for professionals who demand perfection.</p>
+            </div>
+
+            <div class="specs-tabs">
+                <button class="spec-tab active" onclick="switchTab(event, 'display')">Display</button>
+                <button class="spec-tab" onclick="switchTab(event, 'processor')">Processor</button>
+                <button class="spec-tab" onclick="switchTab(event, 'memory')">Memory & I/O</button>
+            </div>
+
+            <div class="specs-content">
+                <div id="display" class="spec-pane active">
+                    <div class="spec-row">
+                        <span class="spec-label">Panel Type</span>
+                        <span class="spec-val">Oxide TFT Active Matrix Mini-LED with Quantum Dot Layer</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Resolution</span>
+                        <span class="spec-val">32,768 x 18,432 (32K Ultra Retina XDR) at 318 PPI</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Refresh Rate</span>
+                        <span class="spec-val">ProMotion adaptive 1Hz to 240Hz with Sub-Millisecond Response</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Color Gamut</span>
+                        <span class="spec-val">100% DCI-P3, Rec. 2020 wide color space, 1.07 billion colors</span>
+                    </div>
+                </div>
+
+                <div id="processor" class="spec-pane">
+                    <div class="spec-row">
+                        <span class="spec-label">Architecture</span>
+                        <span class="spec-val">Apple-Tier M3 Ultra Custom Silicon (3nm Second Gen)</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">CPU Cores</span>
+                        <span class="spec-val">32 Performance Cores, 16 Efficiency Cores</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">GPU Cores</span>
+                        <span class="spec-val">128-Core Next-Gen Metal GPU with Hardware Ray Tracing</span>
+                    </div>
+                </div>
+
+                <div id="memory" class="spec-pane">
+                    <div class="spec-row">
+                        <span class="spec-label">Unified Memory</span>
+                        <span class="spec-val">Configurable up to 512GB Ultra-High Bandwidth LPDDR6 (800 GB/s)</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Storage</span>
+                        <span class="spec-val">Up to 16TB Enterprise NVMe Secure Enclave Encrypted Storage</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Ports</span>
+                        <span class="spec-val">4x Thunderbolt 5 (USB-C), 2x 10Gb Ethernet, 1x 3.5mm Pro Audio Jack</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Checkout Modal -->
+    <div class="modal-backdrop" id="checkoutModal">
+        <div class="modal-container">
+            <button class="modal-close" onclick="closeCheckout()">&times;</button>
+            <div class="modal-header">
+                <span class="badge">Secure Checkout</span>
+                <h3 id="modalProductName">Aura XDR Studio</h3>
+                <p class="modal-price" id="modalProductPrice">$4,999.00</p>
+            </div>
+            <div class="payment-options">
+                <p class="payment-instruction">Select your preferred payment gateway:</p>
+                <a href="https://paypal.me/PerloBilal" target="_blank" class="payment-btn paypal">
+                    <span>Pay with PayPal</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="https://app.binance.com/" target="_blank" class="payment-btn binance" onclick="alert('Binance Pay ID: Bilal_BOUKALKHA')">
+                    <span>Binance Pay (ID: Bilal_BOUKALKHA)</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <div class="crypto-box">
+                    <span class="crypto-label">USDT TRC20 Address:</span>
+                    <code class="crypto-address">TQPudrD33v3Fn6aZKR29YjgujyPDEKFiuu</code>
+                    <button class="btn-copy" onclick="copyCrypto()">Copy Address</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Aura Systems</h4>
+                    <p>Redefining human-computer interaction through uncompromising design and quantum silicon engineering.</p>
+                </div>
+                <div class="footer-col">
+                    <h5>Products</h5>
+                    <a href="#overview">Aura XDR</a>
+                    <a href="#specs">M3 Ultra Workstation</a>
+                    <a href="#bento">Quantum Glass</a>
+                </div>
+                <div class="footer-col">
+                    <h5>Company</h5>
+                    <a href="blog.html">Engineering Journal</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Press Inquiries</a>
+                </div>
+                <div class="footer-col">
+                    <h5>Legal</h5>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Sales Policy</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Aura Technologies Inc. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="https://paypal.me/PerloBilal" target="_blank">PayPal Support</a>
+                    <a href="https://t.me/" target="_blank">USDT Support</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
